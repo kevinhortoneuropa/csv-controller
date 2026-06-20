@@ -1,0 +1,21 @@
+Name,Department,Role,Salary,Start Date,Email,Active
+Alice Johnson,Engineering,Senior Developer,95000,2021-03-15,alice.j@example.com,Yes
+Bob Martinez,Marketing,Campaign Manager,72000,2020-08-01,bob.m@example.com,Yes
+Carol White,Engineering,DevOps Engineer,88000,2022-01-10,carol.w@example.com,Yes
+David Chen,Finance,Financial Analyst,68000,2019-11-22,david.c@example.com,Yes
+Emma Davis,HR,HR Manager,74000,2018-06-05,emma.d@example.com,Yes
+Frank Wilson,Engineering,Backend Developer,82000,2023-02-14,frank.w@example.com,Yes
+Grace Lee,Design,UI/UX Designer,78000,2021-09-30,grace.l@example.com,Yes
+Henry Brown,Sales,Account Executive,65000,2022-05-20,henry.b@example.com,No
+Isabella Taylor,Engineering,F,80000,2023-07-01,isabella.t@example.com,Yes
+James Anderson,Marketing,SEO Specialist,60000,2020-12-15,james.a@example.com,Yes
+Katherine Thomas,Finance,Controller,98000,2017-04-18,katherine.t@example.com,Yes
+Liam Jackson,Engineering,Tech Lead,110000,2019-08-12,liam.j@example.com,Yes
+Mia Harris,Design,Graphic Designer,62000,2022-11-03,mia.h@example.com,Yes
+Noah Clark,Sales,sdf,85000,2018-03-25,noah.c@example.com,Yes
+Olivia Lewis,HR,Recruiter,58000,2023-01-16,olivia.l@example.com,Yes
+Peter Walker,Engineering,QA Engineer,70000,2021-07-08,peter.w@example.com,Yes
+Quinn Hall,Marketing,Content Writer,55000,2022-09-22,quinn.h@example.com,No
+Rachel Young,Finance,Accountant,64000,2020-02-28,rachel.y@example.com,Yes
+Samuel King,Engineering,df,92000,2021-04-05,samuel.k@example.com,Yes
+Tessa Wright,Design,Brand Strategist,76000,2019-10-14,tessa.w@example.com,Yes
